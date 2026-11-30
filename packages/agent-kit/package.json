@@ -79,7 +79,7 @@
   },
   "devDependencies": {
     "@cybermp/browser-types": "^2.0.1",
-    "@cybermp/client-types": "^2.3.6",
+    "@cybermp/client-types": "^2.7.1",
     "@cybermp/server-types": "^3.2.8",
     "@types/node": "^22.13.0",
     "@types/prompts": "^2.4.9",
